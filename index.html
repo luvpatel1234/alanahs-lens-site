@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Alanah's Lens — Capturing Life's Most Beautiful Moments</title>
+<meta name="description" content="Timeless photography for families, couples, newborns, and unforgettable celebrations. Based in Jordan Springs, NSW."/>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<link rel="stylesheet" href="styles.css"/>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        cream: '#F6F1EA',
+        beige: '#E8DDCE',
+        charcoal: '#1C1A17',
+        ink: '#2A2722',
+        gold: '#B8956A',
+        softgold: '#D4B896'
+      },
+      fontFamily: {
+        serif: ['Cormorant Garamond', 'serif'],
+        sans: ['Inter', 'sans-serif']
+      }
+    }
+  }
+}
+</script>
+</head>
+<body class="bg-cream text-charcoal font-sans antialiased overflow-x-hidden">
+
+<nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-500 py-6">
+  <div class="max-w-7xl mx-auto px-6 md:px-10 flex items-center justify-between">
+    <a href="#home" class="font-serif text-2xl tracking-wide text-white nav-logo transition-colors">Alanah's Lens</a>
+    <ul class="hidden md:flex items-center gap-10 text-sm tracking-wider uppercase text-white nav-links">
+      <li><a href="#about" class="hover:text-softgold transition">About</a></li>
+      <li><a href="#services" class="hover:text-softgold transition">Services</a></li>
+      <li><a href="#portfolio" class="hover:text-softgold transition">Portfolio</a></li>
+      <li><a href="#testimonials" class="hover:text-softgold transition">Words</a></li>
+      <li><a href="#contact" class="hover:text-softgold transition">Contact</a></li>
+    </ul>
+    <a href="#contact" class="hidden md:inline-block text-xs tracking-[0.2em] uppercase px-5 py-2.5 border border-white/40 rounded-full text-white hover:bg-white hover:text-charcoal transition-all nav-cta">Book</a>
+    <button id="menuBtn" class="md:hidden text-white"><i data-lucide="menu"></i></button>
+  </div>
+  <div id="mobileMenu" class="hidden md:hidden bg-charcoal/95 backdrop-blur-lg">
+    <ul class="flex flex-col px-6 py-6 gap-5 text-sm uppercase tracking-wider text-white">
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#testimonials">Words</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<section id="home" class="relative h-screen w-full overflow-hidden">
+  <div class="absolute inset-0 hero-bg">
+    <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=2000&q=80" alt="" class="w-full h-full object-cover scale-110" id="heroImg"/>
+    <div class="absolute inset-0 bg-gradient-to-b from-black/40 via-black/30 to-black/70"></div>
+  </div>
+  <div class="relative z-10 h-full flex flex-col items-center justify-center text-center px-6">
+    <p class="text-white/80 text-xs tracking-[0.4em] uppercase mb-6 hero-fade">Jordan Springs · NSW</p>
+    <h1 class="hero-title font-serif text-white text-5xl md:text-7xl lg:text-8xl leading-[1.05] max-w-5xl font-light">
+      Capturing Life's<br/><em class="italic text-softgold">Most Beautiful</em> Moments
+    </h1>
+    <p class="hero-fade text-white/85 text-lg md:text-xl mt-8 max-w-2xl font-light">Timeless photography for families, couples, newborns, and unforgettable celebrations.</p>
+    <div class="hero-fade flex flex-col sm:flex-row gap-4 mt-12">
+      <a href="#portfolio" class="px-8 py-4 bg-white text-charcoal text-xs tracking-[0.25em] uppercase rounded-full hover:bg-softgold hover:text-white transition-all duration-500">View Portfolio</a>
+      <a href="#contact" class="px-8 py-4 border border-white/60 text-white text-xs tracking-[0.25em] uppercase rounded-full hover:bg-white hover:text-charcoal transition-all duration-500">Book a Session</a>
+    </div>
+  </div>
+  <div class="absolute bottom-10 left-1/2 -translate-x-1/2 z-10 text-white/70 text-xs tracking-[0.3em] uppercase flex flex-col items-center gap-3 hero-fade">
+    <span>Scroll</span>
+    <div class="w-px h-12 bg-white/40 scroll-line"></div>
+  </div>
+</section>
+
+<section id="about" class="py-32 md:py-44 px-6 md:px-10 bg-cream">
+  <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-16 md:gap-24 items-center">
+    <div class="reveal">
+      <img src="https://images.unsplash.com/photo-1554080353-a576cf803bda?w=1200&q=80" alt="Alanah" class="w-full h-[600px] object-cover rounded-sm"/>
+    </div>
+    <div class="reveal">
+      <p class="text-xs tracking-[0.3em] uppercase text-gold mb-6">The Photographer</p>
+      <h2 class="font-serif text-4xl md:text-6xl font-light leading-tight mb-8">Capturing life's <em class="italic text-gold">quiet beauty.</em></h2>
+      <p class="text-ink/80 leading-relaxed mb-5 text-[15px]">Photography, to me, is more than just a technical process; it is an act of preservation. Based in the heart of Jordan Springs, <strong class="font-medium">Alanah's Lens</strong> was born from a deep-seated passion for documenting the raw, unscripted beauty of human connection.</p>
+      <p class="text-ink/80 leading-relaxed mb-5 text-[15px]">I believe that the most profound stories aren't found in forced poses, but in the fleeting glances, the gentle touch of a hand, and the quiet laughter that fills the spaces in between. My approach is centered on authenticity — every image serves as a timeless window back to a feeling, not just a moment.</p>
+      <p class="text-ink/80 leading-relaxed text-[15px]">Whether we are documenting the soft glow of maternity, the delicate first days of a newborn, or the energetic spirit of a growing family, my primary goal is to cultivate an environment of <em class="italic">absolute calm and comfort</em>.</p>
+      <div class="mt-10 flex items-center gap-6">
+        <div class="w-12 h-px bg-gold"></div>
+        <p class="font-serif italic text-xl">— Alanah</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="services" class="py-32 md:py-44 px-6 md:px-10 bg-charcoal text-cream">
+  <div class="max-w-7xl mx-auto">
+    <div class="text-center mb-20 reveal">
+      <p class="text-xs tracking-[0.3em] uppercase text-softgold mb-6">The Portfolio</p>
+      <h2 class="font-serif text-4xl md:text-6xl font-light">A Collection of <em class="italic text-softgold">Services</em></h2>
+      <p class="text-cream/60 max-w-xl mx-auto mt-6 text-[15px] leading-relaxed">Thoughtfully curated experiences designed to preserve the chapters of your story with elegance and truth.</p>
+    </div>
+    <div id="servicesGrid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-px bg-cream/10"></div>
+  </div>
+</section>
+
+<section id="portfolio" class="py-32 md:py-44 px-6 md:px-10 bg-cream">
+  <div class="max-w-7xl mx-auto">
+    <div class="text-center mb-16 reveal">
+      <p class="text-xs tracking-[0.3em] uppercase text-gold mb-6">Gallery</p>
+      <h2 class="font-serif text-4xl md:text-6xl font-light">Moments, <em class="italic text-gold">Preserved.</em></h2>
+    </div>
+    <div id="filters" class="flex flex-wrap justify-center gap-2 md:gap-6 mb-12 reveal text-xs tracking-[0.2em] uppercase"></div>
+    <div id="masonry" class="masonry"></div>
+  </div>
+</section>
+
+<section id="testimonials" class="py-32 md:py-44 px-6 md:px-10 bg-beige/40">
+  <div class="max-w-7xl mx-auto">
+    <div class="text-center mb-20 reveal">
+      <p class="text-xs tracking-[0.3em] uppercase text-gold mb-6">Kind Words</p>
+      <h2 class="font-serif text-4xl md:text-6xl font-light">From the <em class="italic text-gold">Heart.</em></h2>
+    </div>
+    <div id="testimonialsGrid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+  </div>
+</section>
+
+<section id="contact" class="py-32 md:py-44 px-6 md:px-10 bg-charcoal text-cream relative overflow-hidden">
+  <div class="absolute inset-0 opacity-10">
+    <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=2000&q=80" alt="" class="w-full h-full object-cover"/>
+  </div>
+  <div class="relative max-w-6xl mx-auto grid md:grid-cols-2 gap-16">
+    <div class="reveal">
+      <p class="text-xs tracking-[0.3em] uppercase text-softgold mb-6">Get in Touch</p>
+      <h2 class="font-serif text-4xl md:text-6xl font-light leading-tight mb-8">Let's create something <em class="italic text-softgold">beautiful</em> together.</h2>
+      <p class="text-cream/70 leading-relaxed mb-12 text-[15px]">Your life is a collection of fleeting wonders — don't let them fade into memory. I am here to ensure those stories are told with elegance and truth.</p>
+      <div class="space-y-6 text-[15px]">
+        <div class="flex items-center gap-4"><i data-lucide="phone" class="w-5 h-5 text-softgold"></i><a href="tel:0431795863" class="hover:text-softgold transition">0431 795 863</a></div>
+        <div class="flex items-center gap-4"><i data-lucide="map-pin" class="w-5 h-5 text-softgold"></i><span>Jordan Springs, NSW 2747 · By Appointment</span></div>
+        <div class="flex items-center gap-4"><i data-lucide="instagram" class="w-5 h-5 text-softgold"></i><a href="#" class="hover:text-softgold transition">@alanahslens</a></div>
+      </div>
+    </div>
+    <form id="bookForm" class="reveal glass rounded-sm p-8 md:p-10 space-y-5">
+      <div class="grid sm:grid-cols-2 gap-5">
+        <input required placeholder="Your Name" class="bg-transparent border-b border-cream/30 py-3 px-1 focus:outline-none focus:border-softgold transition placeholder-cream/50"/>
+        <input required type="email" placeholder="Email" class="bg-transparent border-b border-cream/30 py-3 px-1 focus:outline-none focus:border-softgold transition placeholder-cream/50"/>
+      </div>
+      <select class="w-full bg-transparent border-b border-cream/30 py-3 px-1 focus:outline-none focus:border-softgold transition text-cream/80">
+        <option class="bg-charcoal">Select a Service</option>
+        <option class="bg-charcoal">Wedding</option>
+        <option class="bg-charcoal">Engagement</option>
+        <option class="bg-charcoal">Family</option>
+        <option class="bg-charcoal">Maternity</option>
+        <option class="bg-charcoal">Newborn</option>
+        <option class="bg-charcoal">Event</option>
+      </select>
+      <input type="date" class="w-full bg-transparent border-b border-cream/30 py-3 px-1 focus:outline-none focus:border-softgold transition text-cream/80"/>
+      <textarea rows="4" placeholder="Tell me about your vision..." class="w-full bg-transparent border-b border-cream/30 py-3 px-1 focus:outline-none focus:border-softgold transition placeholder-cream/50 resize-none"></textarea>
+      <button type="submit" class="w-full mt-6 py-4 bg-softgold text-charcoal text-xs tracking-[0.25em] uppercase rounded-full hover:bg-cream transition-all duration-500">Send Inquiry</button>
+      <p id="formMsg" class="text-softgold text-sm text-center hidden">Thank you — I'll be in touch soon.</p>
+    </form>
+  </div>
+</section>
+
+<footer class="bg-charcoal text-cream/70 border-t border-cream/10 py-14 px-6 md:px-10">
+  <div class="max-w-7xl mx-auto grid md:grid-cols-3 gap-10 items-center">
+    <div>
+      <p class="font-serif text-2xl text-cream mb-2">Alanah's Lens</p>
+      <p class="text-xs tracking-[0.2em] uppercase text-cream/50">Jordan Springs · NSW</p>
+    </div>
+    <ul class="flex justify-center gap-8 text-xs tracking-[0.2em] uppercase">
+      <li><a href="#about" class="hover:text-softgold transition">About</a></li>
+      <li><a href="#services" class="hover:text-softgold transition">Services</a></li>
+      <li><a href="#portfolio" class="hover:text-softgold transition">Portfolio</a></li>
+      <li><a href="#contact" class="hover:text-softgold transition">Contact</a></li>
+    </ul>
+    <div class="flex md:justify-end gap-5">
+      <a href="#" class="hover:text-softgold transition"><i data-lucide="instagram" class="w-5 h-5"></i></a>
+      <a href="#" class="hover:text-softgold transition"><i data-lucide="facebook" class="w-5 h-5"></i></a>
+      <a href="mailto:hello@alanahslens.com" class="hover:text-softgold transition"><i data-lucide="mail" class="w-5 h-5"></i></a>
+    </div>
+  </div>
+  <div class="max-w-7xl mx-auto text-center text-xs tracking-[0.2em] uppercase text-cream/40 mt-12 pt-8 border-t border-cream/10">
+    © 2026 Alanah's Lens · All Rights Reserved
+  </div>
+</footer>
+
+<a href="#contact" id="floatingCTA" class="md:hidden fixed bottom-6 right-6 z-40 bg-softgold text-charcoal rounded-full px-5 py-3 text-xs tracking-[0.2em] uppercase shadow-2xl">Book</a>
+
+<div id="lightbox" class="fixed inset-0 z-[100] bg-black/95 hidden items-center justify-center p-4">
+  <button id="lbClose" class="absolute top-6 right-6 text-white"><i data-lucide="x" class="w-8 h-8"></i></button>
+  <img id="lbImg" src="" alt="" class="max-w-full max-h-[90vh] object-contain"/>
+</div>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
